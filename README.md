@@ -336,6 +336,7 @@ List of software tools and platforms used in quantitative finance.
 - [Alpaca](https://alpaca.markets/) - Commission-free algorithmic trading API with paper trading support.
 - [AWS SageMaker](https://aws.amazon.com/sagemaker/) - Cloud-based ML training and deployment for quantitative models.
 - [Docker](https://www.docker.com/) / [Kubernetes](https://kubernetes.io/) - Containerization and orchestration for scalable trading systems.
+- **[Boxline IBKR](https://github.com/vuto-ai/boxline-ibkr)** - Non-custodial Interactive Brokers (`ib_async`) SPX & ESTX50 box-spread pricing engine, local read-only TWS/IB Gateway WhatIf margin verifier, live NY Fed SOFR / ECB ESTR JSON API, and Official MCP Server (`com.useboxline/boxline`, [useboxline.com](https://useboxline.com)).
 
 #### 4. **Research Environments**
 - [Jupyter Notebook](https://jupyter.org/) - Interactive strategy prototyping and data exploration.
