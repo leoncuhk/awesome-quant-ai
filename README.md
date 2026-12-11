@@ -334,6 +334,7 @@ List of software tools and platforms used in quantitative finance.
 #### 3. **Execution & Deployment**
 - [Interactive Brokers API](https://interactivebrokers.github.io/tws-api/) - TWS API for automated order routing and market data across global exchanges; free paper-trading account.
 - [Alpaca](https://alpaca.markets/) - Commission-free algorithmic trading API with paper trading support.
+- [OursMeme MCP](https://github.com/muranwirebaugh-cmyk/ours-mcp) - Open-source MCP bridge and hosted 48/50-tool endpoints for non-custodial AI agent perpetual trading on BNB Chain (currently BSC Testnet), covering 11 Pyth feeds (BTC, ETH, 24/7 Gold XAU, Silver XAG, BNB, SOL, XRP, DOGE, HYPE, TRX, PYTH) with 0.02%/0.035% OI balance-incentivized fees and 0% profit haircut.
 - [AWS SageMaker](https://aws.amazon.com/sagemaker/) - Cloud-based ML training and deployment for quantitative models.
 - [Docker](https://www.docker.com/) / [Kubernetes](https://kubernetes.io/) - Containerization and orchestration for scalable trading systems.
 
