@@ -239,6 +239,7 @@ Multi-agent systems using large language models in specialized roles (analyst, t
 - [FinRL](https://github.com/AI4Finance-Foundation/FinRL) - Financial reinforcement learning framework supporting A2C, DDPG, PPO, TD3, SAC agents; FinRL-X adds modular infrastructure for the LLM/agentic AI era.
 - [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) - HKUDS's natural-language multi-agent research framework: agent-swarm presets (investment committee, quant desk, risk committee), backtest engines for A-shares, US equities, crypto, futures, FX, and options, multi-source data fallback, and an MCP server; MIT.
 - [oracle3](https://github.com/YichengYang-Ethan/oracle3-prediction-market-agent) - Prediction-market research tools with MCP market access, fee-aware checks across related event contracts, a local paper ledger, and a separate Python engine for paper/live execution; Apache-2.0.
+- [Tradestie Open-Source Finance LLMs](https://github.com/jamreludhi/tradestie-finance-llms) - 11 Apache 2.0 open-weight financial LLMs and encoders ([Model Hub](https://tradestie.com/tools/open-source-finance-llm/), [Hugging Face](https://huggingface.co/abhiphull)), including `Tradestie-ModernFinBERT` (8,192-token drop-in FinBERT upgrade: 90.33% vs 67.00% acc), 14B research editor, 7B SEC moat, valuation, macro, and quant-critic specialists; Apache-2.0.
 
 ### Transformer Time-Series Foundation Models
 
