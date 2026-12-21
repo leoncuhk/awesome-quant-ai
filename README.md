@@ -355,6 +355,7 @@ Online courses, tutorials, and workshops focused on quantitative investing and m
 - [WorldQuant University MSc in Financial Engineering](https://www.wqu.edu/) - Tuition-free, accredited online master's degree in financial engineering.
 - [Marcos López de Prado's Lectures](https://www.quantresearch.org/Lectures.htm) - Free lecture slides from his Cornell graduate courses on financial machine learning.
   
+- [Build Your Own Trading Bot](https://github.com/virtualtradrs/build-your-own-trading-bot) - Free eight-stage roadmap for building an algorithmic trading bot from zero to paper trading, with hand-checked resources and a done-when check at each stage.
 
 ## Books
 
