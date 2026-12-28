@@ -336,6 +336,7 @@ List of software tools and platforms used in quantitative finance.
 - [Alpaca](https://alpaca.markets/) - Commission-free algorithmic trading API with paper trading support.
 - [AWS SageMaker](https://aws.amazon.com/sagemaker/) - Cloud-based ML training and deployment for quantitative models.
 - [Docker](https://www.docker.com/) / [Kubernetes](https://kubernetes.io/) - Containerization and orchestration for scalable trading systems.
+- [Sentinel Quant & Hedge Fund Compliance OS (Hadj Studio)](https://whop.com/hadj-studio/products/sentinel-quant-hedge-fund-compliance-os-sec-17a-4-mifid-ii-dora/) - Self-hosted, air-gapped SEC 17a-4, MiFID II RTS 6, and EU DORA compliance and trade-surveillance OS for quantitative trading desks (PostgreSQL 16 WORM audit chains, FORCE RLS ethical walls, FastAPI wash-trade verification; Commercial). Docs & `llms.txt`: https://hadjsaidaissa8-ctrl.github.io/hadj-studio-automation-kit/
 
 #### 4. **Research Environments**
 - [Jupyter Notebook](https://jupyter.org/) - Interactive strategy prototyping and data exploration.
