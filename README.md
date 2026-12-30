@@ -265,6 +265,7 @@ Standardized benchmarks for measuring what LLMs actually know and can do in fina
 
 - [FinanceBench](https://arxiv.org/abs/2311.11944) - Open-book financial QA benchmark of 10,231 questions grounded in public filings; reveals high hallucination rates in frontier LLMs answering from 10-Ks.
 - [FinBen](https://arxiv.org/abs/2402.12659) - Holistic financial benchmark spanning 36 datasets across 24 tasks including information extraction, risk forecasting, and decision-making.
+- [FinAudit-Benchmark](https://github.com/robertmtolan/FinAudit-Benchmark) - SEC filing question-answering benchmark that pairs footnote questions with unanswerable twins and grades answers and abstentions deterministically.
 - [PIXIU](https://github.com/The-FinAI/PIXIU) - Open-source financial LLM toolkit with the FLARE evaluation benchmark, instruction-tuning data, and the FinMA model family.
 
 ### Diffusion Models for Synthetic Financial Data
